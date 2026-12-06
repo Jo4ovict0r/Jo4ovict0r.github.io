@@ -1,116 +1,433 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta name="description" content="Portfólio de João Victor — Estudante de Desenvolvimento de Sistemas no SENAI focado em Desenvolvimento Web Full-Stack e Python. Projetos práticos em HTML, CSS, JavaScript, Node.js, PHP e SQL.">
+    <meta property="og:title" content="João Victor | Desenvolvedor Web em Formação">
+    <meta property="og:description" content="Portfólio com projetos práticos, habilidades técnicas e formas de contato de João Victor.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jo4ovict0r.github.io/">
+    <title>João Victor | Desenvolvedor Full-Stack em Formação</title>
 
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234D389C'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23ffffff'%3EJV%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    
-    <title>João Victor</title>
 </head>
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <a class="skip-link" href="#inicio">Pular para o conteúdo principal</a>
 
-    <section id="inicio">
-        <div><h4>Olá, meu nome é <strong id="nome">João Victor</strong> e estou cursando</h4>
-        <h1 class="texto" id="area">DESENVOLVIMENTO DE SISTEMAS</h1>
-        </div>
+    <header class="site-header" id="topo">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a href="#inicio" class="brand" aria-label="Início — João Victor">
+                <span class="brand-bracket">&lt;</span>JV<span class="brand-bracket">/&gt;</span>
+            </a>
 
-        <ul id="redes">
-            <li><a href="http://www.linkedin.com/in/jo%C3%A3o-victor-0407392b8/"><i class="fa-brands fa-linkedin rede" id="linkedin"></i></a></li>
-            <li><a href="https://github.com/Jo4ovict0r"><i class="fa-brands fa-github rede" id="github"></i></a></li>
-        </ul>
-
-    </section>
-    <section id="sobre-mim">
-        <h2 class="texto">Sobre mim</h2>
-        <p class="texto">
-            Sou um futuro Desenvolvedor web, full-stack, atualmente estou cursando DS(desenvolvimento de sistemas) pelo SENAI.
-        </p>
-    </section>
-    <section id="habilidades">
-        <h2 class="texto">Habilidades </h2>
-        <p >
-        <ul >
-            <li><i class="fa-brands fa-html5" ></i>HTML</li>
-            <li><i class="fa-brands fa-css3-alt"></i>CSS</li>
-            <li><i class="fa-brands fa-js"></i>JavaScrpit</li>
-            <li><i class="fa-brands fa-python"></i>Pyhon</li>
-            <li><i class="fa-brands fa-node-js"></i>Node.js</li>
-            <li><i class="fa-solid fa-database"></i>SQL - MySQL</li>
-            <li><i class="fa-brands fa-php"></i>PHP</li>
-        </ul>
-        </p>
-    </section>
-
-    <section id="projetos">
-        <h2>Projetos</h2>
-        <div id="projetos-box" >
-           <!--<button id="btnClima" type="button" class="btn-primary btn projeto" data-bs-toggle="modal" data-bs-target="#projetoClima">
-            <h4>Clima</h4>
-                <p>Este projeto mostra o clima</p>
-            </button> -->
-            <button class="open-modal projeto" data-modal="modal-1">
-                <h4>Horário</h4>
-                <p>Horário simples e agradável</p>
-            </button>
-            <dialog id="modal-1">
-                <div class="modal-body">
-                <button class="close-modal" data-modal="modal-1"><i class="fa-solid fa-xmark"></i></button>
-                <h1>Horário</h1>
-                <a href="https://jo4ovict0r.github.io/Hora/index.html">Projeto</a>
-                <div id="hora-texto"></div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+                    <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                </button>
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu de navegação">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
             </div>
-             </dialog>
-            <button class="open-modal projeto" data-modal="modal-2">
-                <h4>Clima</h4>
-                <p>Este projeto mostra o clima</p>
-            </button>
 
-            <dialog id="modal-2">
-                <div class="modal-body">
-                <button class="close-modal" data-modal="modal-2"><i class="fa-solid fa-xmark"></i></button>
-                <h1>Clima</h1>
-                <a href="https://jo4ovict0r.github.io/Clima-front/index.html">Projeto</a>
-                <div id="clima-texto"></div>
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#sobre-mim">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato" class="nav-cta">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Aberto a oportunidades de estágio e projetos júnior</span>
+                    </div>
+
+                    <p class="hero-greeting">Olá, eu sou <strong id="nome">João Victor</strong></p>
+                    <h1 id="area">
+                        Desenvolvedor Web <span class="gradient-text">Full-Stack</span> em formação
+                    </h1>
+                    <p class="hero-subtitle">
+                        Estudante de <strong>Desenvolvimento de Sistemas no SENAI</strong> com foco em aplicações web responsivas, consumo de APIs REST e fundamentos sólidos em <strong>JavaScript, Python, Node.js, PHP e SQL</strong>.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projetos" class="btn btn-primary">
+                            <i class="fa-solid fa-code" aria-hidden="true"></i>
+                            <span>Ver Projetos</span>
+                        </a>
+                        <a href="#contato" class="btn btn-secondary">
+                            <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                            <span>Entrar em Contato</span>
+                        </a>
+                    </div>
+
+                    <ul id="redes" class="social-list" aria-label="Redes sociais">
+                        <li>
+                            <a href="https://github.com/Jo4ovict0r" target="_blank" rel="noopener noreferrer" aria-label="GitHub de João Victor">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-0407392b8/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de João Victor">
+                                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:joaovictor180611@gmail.com" aria-label="Enviar e-mail para João Victor">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                <span>E-mail</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <aside class="hero-card" aria-label="Resumo do perfil técnico">
+                    <div class="code-window">
+                        <div class="code-window-bar">
+                            <span class="dot red" aria-hidden="true"></span>
+                            <span class="dot yellow" aria-hidden="true"></span>
+                            <span class="dot green" aria-hidden="true"></span>
+                            <span class="window-title">perfil.json</span>
+                        </div>
+                        <pre class="code-content"><code>{
+  <span class="key">"nome"</span>: <span class="str">"João Victor"</span>,
+  <span class="key">"local"</span>: <span class="str">"Avaré, SP — Brasil"</span>,
+  <span class="key">"formacao"</span>: <span class="str">"Técnico em DS (SENAI)"</span>,
+  <span class="key">"foco"</span>: [
+    <span class="str">"Front-end Responsivo"</span>,
+    <span class="str">"Back-end &amp; APIs"</span>,
+    <span class="str">"Python &amp; SQL"</span>
+  ],
+  <span class="key">"disponivel"</span>: <span class="bool">true</span>
+}</code></pre>
+                    </div>
+                </aside>
             </div>
-             </dialog>
-            <!--
-            <a href="" class="projeto"></a>
-            <a href="" class="projeto"></a>
-            <a href="" class="projeto"></a>
-            <a href="" class="projeto"></a>
-            -->
+        </section>
+
+        <section id="sobre-mim" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01. Trajetória</span>
+                    <h2>Sobre mim</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            Tenho 17 anos e curso <strong>Desenvolvimento de Sistemas no SENAI</strong>, construindo uma base prática que une interface, lógica de programação e persistência de dados.
+                        </p>
+                        <p>
+                            Mais do que apenas estudar sintaxe, busco transformar ideias em projetos reais publicados na web — praticando consumo de APIs externas, manipulação de DOM, estilização responsiva e versionamento com Git.
+                        </p>
+                    </div>
+
+                    <div class="highlights-grid">
+                        <article class="highlight-card">
+                            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                            <h3>Formação SENAI</h3>
+                            <p>Curso técnico em Desenvolvimento de Sistemas com foco em projetos práticos.</p>
+                        </article>
+                        <article class="highlight-card">
+                            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                            <h3>Visão Full-Stack</h3>
+                            <p>Integração entre front-end moderno, lógica back-end (Node.js/PHP/Python) e banco SQL.</p>
+                        </article>
+                        <article class="highlight-card">
+                            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                            <h3>Aprendizado Contínuo</h3>
+                            <p>Evolução constante por meio de código aberto, versionamento no GitHub e novos desafios.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02. Stack Técnica</span>
+                    <h2>Habilidades</h2>
+                    <p class="section-desc">Tecnologias e ferramentas que utilizo nos meus estudos e projetos.</p>
+                </div>
+
+                <div class="filter-bar" role="tablist" aria-label="Filtrar habilidades por categoria">
+                    <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">Todas</button>
+                    <button class="filter-btn" type="button" data-filter="frontend" role="tab" aria-selected="false">Front-end</button>
+                    <button class="filter-btn" type="button" data-filter="backend" role="tab" aria-selected="false">Back-end &amp; Dados</button>
+                    <button class="filter-btn" type="button" data-filter="tools" role="tab" aria-selected="false">Ferramentas</button>
+                </div>
+
+                <ul class="skills-grid">
+                    <li class="skill-card" data-category="frontend">
+                        <i class="fa-brands fa-html5 skill-icon html" aria-hidden="true"></i>
+                        <div>
+                            <h3>HTML5</h3>
+                            <span>Estrutura semântica &amp; acessibilidade</span>
+                        </div>
+                    </li>
+                    <li class="skill-card" data-category="frontend">
+                        <i class="fa-brands fa-css3-alt skill-icon css" aria-hidden="true"></i>
+                        <div>
+                            <h3>CSS3</h3>
+                            <span>Flexbox, Grid, animações &amp; responsividade</span>
+                        </div>
+                    </li>
+                    <li class="skill-card" data-category="frontend">
+                        <i class="fa-brands fa-js skill-icon js" aria-hidden="true"></i>
+                        <div>
+                            <h3>JavaScript</h3>
+                            <span>ES6+, manipulação do DOM &amp; Fetch API</span>
+                        </div>
+                    </li>
+                    <li class="skill-card" data-category="backend">
+                        <i class="fa-brands fa-python skill-icon py" aria-hidden="true"></i>
+                        <div>
+                            <h3>Python</h3>
+                            <span>Lógica, automação &amp; fundamentos back-end</span>
+                        </div>
+                    </li>
+                    <li class="skill-card" data-category="backend">
+                        <i class="fa-brands fa-node-js skill-icon node" aria-hidden="true"></i>
+                        <div>
+                            <h3>Node.js</h3>
+                            <span>Ambiente server-side em JavaScript</span>
+                        </div>
+                    </li>
+                    <li class="skill-card" data-category="backend">
+                        <i class="fa-brands fa-php skill-icon php" aria-hidden="true"></i>
+                        <div>
+                            <h3>PHP</h3>
+                            <span>Desenvolvimento web server-side</span>
+                        </div>
+                    </li>
+                    <li class="skill-card" data-category="backend">
+                        <i class="fa-solid fa-database skill-icon sql" aria-hidden="true"></i>
+                        <div>
+                            <h3>SQL / MySQL</h3>
+                            <span>Modelagem relacional &amp; consultas</span>
+                        </div>
+                    </li>
+                    <li class="skill-card" data-category="tools">
+                        <i class="fa-brands fa-git-alt skill-icon git" aria-hidden="true"></i>
+                        <div>
+                            <h3>Git &amp; GitHub</h3>
+                            <span>Versionamento, branches &amp; GitHub Pages</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projetos" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03. Portfólio Prático</span>
+                    <h2>Projetos em Destaque</h2>
+                    <p class="section-desc">Aplicações publicadas com código-fonte aberto e demonstração ao vivo.</p>
+                </div>
+
+                <div id="projetos-box" class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-preview preview-clima" aria-hidden="true">
+                            <div class="preview-badge"><i class="fa-solid fa-cloud-sun"></i> OpenWeather API</div>
+                            <div class="preview-mock">
+                                <span class="mock-city">Avaré, BR</span>
+                                <span class="mock-temp">26°C</span>
+                                <span class="mock-meta">Máx 29° • Mín 18° • Umidade 62%</span>
+                            </div>
+                        </div>
+
+                        <div class="project-body">
+                            <div class="project-top">
+                                <h3>Previsão do Clima</h3>
+                                <span class="project-type">API Web</span>
+                            </div>
+                            <p class="project-desc">
+                                Aplicação para consulta meteorológica em tempo real por cidade, exibindo temperatura atual, mínima, máxima, condição climática e umidade do ar.
+                            </p>
+                            <ul class="tech-tags" aria-label="Tecnologias usadas">
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript</li>
+                                <li>OpenWeather API</li>
+                            </ul>
+                            <div class="project-actions">
+                                <a href="https://jo4ovict0r.github.io/Clima-front/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                    <span>Ver Demo</span>
+                                </a>
+                                <a href="https://github.com/Jo4ovict0r/Clima-front" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                    <span>Código</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm open-modal" type="button" data-modal="modal-clima">
+                                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                                    <span>Detalhes</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-preview preview-hora" aria-hidden="true">
+                            <div class="preview-badge"><i class="fa-regular fa-clock"></i> Ciclo Dia / Noite</div>
+                            <div class="preview-mock">
+                                <div class="sky-orb"></div>
+                                <span class="mock-clock">20:37:15</span>
+                                <span class="mock-meta">Sol, lua e estrelas dinâmicos</span>
+                            </div>
+                        </div>
+
+                        <div class="project-body">
+                            <div class="project-top">
+                                <h3>Relógio Dinâmico (Hora)</h3>
+                                <span class="project-type">UI Interativa</span>
+                            </div>
+                            <p class="project-desc">
+                                Relógio em tempo real com cenário responsivo ao horário do dia: movimenta o sol e a lua pela tela e gera um céu estrelado automaticamente à noite.
+                            </p>
+                            <ul class="tech-tags" aria-label="Tecnologias usadas">
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript</li>
+                                <li>DOM &amp; Date API</li>
+                            </ul>
+                            <div class="project-actions">
+                                <a href="https://jo4ovict0r.github.io/Hora/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                    <span>Ver Demo</span>
+                                </a>
+                                <a href="https://github.com/Jo4ovict0r/Hora" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                    <span>Código</span>
+                                </a>
+                                <button class="btn btn-ghost btn-sm open-modal" type="button" data-modal="modal-hora">
+                                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                                    <span>Detalhes</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section section-alt">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-copy">
+                        <span class="section-tag">04. Vamos Conversar</span>
+                        <h2>Pronto para contribuir no seu time ou projeto</h2>
+                        <p>
+                            Estou buscando minha primeira oportunidade como estagiário ou desenvolvedor júnior (ou colaborações em projetos web). Se quiser trocar uma ideia, meu contato está sempre aberto.
+                        </p>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a href="mailto:joaovictor180611@gmail.com" class="btn btn-primary">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <span>Enviar E-mail</span>
+                        </a>
+                        <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="joaovictor180611@gmail.com">
+                            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                            <span id="copy-email-label">Copiar E-mail</span>
+                        </button>
+                        <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-0407392b8/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="current-year"></span> João Victor • Desenvolvido em HTML, CSS e JavaScript</p>
+            <a href="#topo" class="back-to-top">
+                <span>Voltar ao topo</span>
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
         </div>
-        
-    </section>
-    
+    </footer>
 
+    <dialog id="modal-clima" aria-labelledby="modal-clima-title">
+        <div class="modal-body">
+            <button class="close-modal" type="button" data-modal="modal-clima" aria-label="Fechar detalhes de Previsão do Clima">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <span class="section-tag">Projeto 01</span>
+            <h2 id="modal-clima-title">Previsão do Clima (Clima-front)</h2>
+            <p class="modal-lead">
+                Aplicação front-end que consulta dados meteorológicos em tempo real usando a API pública da OpenWeather.
+            </p>
+            <div class="modal-details">
+                <h3>O que foi implementado</h3>
+                <ul>
+                    <li>Busca dinâmica por nome da cidade com tratamento de entrada do usuário.</li>
+                    <li>Integração assíncrona via <code>fetch</code> e manipulação do DOM com JavaScript modular.</li>
+                    <li>Exibição clara de temperatura atual, mínima, máxima, condição climática e umidade.</li>
+                </ul>
+            </div>
+            <div class="modal-footer-actions">
+                <a href="https://jo4ovict0r.github.io/Clima-front/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span>Abrir Aplicação</span>
+                </a>
+                <a href="https://github.com/Jo4ovict0r/Clima-front" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    <span>Repositório no GitHub</span>
+                </a>
+            </div>
+        </div>
+    </dialog>
 
-<!-- MODAL PROJETO CLIMA
-    <div class="modal fade" id="projetoClima" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        <a href="https://jo4ovict0r.github.io/Clima-front/index.html">Projeto</a>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-        <button type="button" class="btn btn-primary">Save changes</button>
-      </div>
-    </div>
-  </div>
-</div>
- FIM MODAL PROJETO CLIMA-->
+    <dialog id="modal-hora" aria-labelledby="modal-hora-title">
+        <div class="modal-body">
+            <button class="close-modal" type="button" data-modal="modal-hora" aria-label="Fechar detalhes de Relógio Dinâmico">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <span class="section-tag">Projeto 02</span>
+            <h2 id="modal-hora-title">Relógio Dinâmico (Hora)</h2>
+            <p class="modal-lead">
+                Interface visual que sincroniza a passagem do tempo com a atmosfera da tela em tempo real.
+            </p>
+            <div class="modal-details">
+                <h3>O que foi implementado</h3>
+                <ul>
+                    <li>Atualização contínua a cada segundo utilizando <code>Date</code> e <code>setInterval</code>.</li>
+                    <li>Transição automática entre tema diurno (sol em arco pela tela) e noturno (lua e estrelas posicionadas dinamicamente).</li>
+                    <li>Cálculo proporcional de coordenadas baseado nas dimensões da viewport.</li>
+                </ul>
+            </div>
+            <div class="modal-footer-actions">
+                <a href="https://jo4ovict0r.github.io/Hora/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span>Abrir Aplicação</span>
+                </a>
+                <a href="https://github.com/Jo4ovict0r/Hora" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    <span>Repositório no GitHub</span>
+                </a>
+            </div>
+        </div>
+    </dialog>
 
-<script src="js/script.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
